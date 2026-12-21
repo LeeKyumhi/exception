@@ -10,8 +10,8 @@
 ## 파일
 | 파일 | 내용 |
 |---|---|
-| `src/TryCatchDemo.java` | try 안의 return과 finally 실행 순서를 확인하는 예제 |
+| `src/FinallyDemo.java` | try 안의 return과 finally 실행 순서를 확인하는 예제 |
 | `src/Main.java` | IntelliJ 기본 Main (1부터 5까지 출력) |
 
 ## 실행
-IntelliJ에서 `src/Main.java`를 실행합니다.
+IntelliJ에서 `src/FinallyDemo.java`를 실행합니다.
